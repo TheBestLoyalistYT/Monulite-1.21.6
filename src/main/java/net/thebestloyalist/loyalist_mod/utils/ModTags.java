@@ -23,6 +23,8 @@ public class ModTags {
 
         private static TagKey<Item> createTag(String name) {
             return TagKey.of(RegistryKeys.ITEM, Identifier.of(LoyalistMod.MOD_ID, name));
+
+            //"e"""
         }
     }
 }
