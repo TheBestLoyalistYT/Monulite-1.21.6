@@ -1,9 +1,9 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "loyalist_mod:monulite_block"
-    }
+    [
+      "loyalist_mod:monulite_block"
+    ]
   ],
   "result": {
     "id": "loyalist_mod:monulite_ingot",

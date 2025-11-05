@@ -1,20 +1,17 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "&#&",
+    " # ",
     "#$#",
-    "&#&"
+    " # "
   ],
   "key": {
-    "#": {
-      "item": "minecraft:chiseled_tuff"
-    },
-    "&": {
-      "item": "minecraft:iron_nugget"
-    },
-    "$": {
-      "item": "minecraft:blaze_powder"
-    }
+    "#": [
+      "minecraft:iron_ingot"
+    ],
+    "$": [
+      "minecraft:blaze_powder"
+    ]
   },
   "result": {
     "id": "loyalist_mod:coin_mold",

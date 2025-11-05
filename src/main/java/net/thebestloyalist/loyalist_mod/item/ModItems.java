@@ -25,16 +25,16 @@ public class ModItems {
     public static final Item MONULITE_COIN_STACK = registerItem("monulite_coin_stack", Item::new);
 
     public static final Item MONULITE_SWORD = registerItem("monulite_sword",
-            setting -> new Item(setting.sword(ModToolMaterials.MONULITE_SWORD,3, -2.4f).rarity(Rarity.EPIC)));
+            setting -> new Item(setting.sword(ModToolMaterials.MONULITE_SWORD,4, -2.4f).rarity(Rarity.EPIC)));
 
     public static final Item MONULITE_PICKAXE = registerItem("monulite_pickaxe",
-            setting -> new Item(setting.pickaxe(ModToolMaterials.MONULITE_PICKAXE,1, -2.8f).rarity(Rarity.EPIC)));
+            setting -> new Item(setting.pickaxe(ModToolMaterials.MONULITE_PICKAXE,2, -2.8f).rarity(Rarity.EPIC)));
 
     public static final Item MONULITE_SHOVEL = registerItem("monulite_shovel",
-            setting -> new Item(setting.shovel(ModToolMaterials.MONULITE_SHOVEL,1, -3.0f).rarity(Rarity.EPIC)));
+            setting -> new Item(setting.shovel(ModToolMaterials.MONULITE_SHOVEL,2, -3.0f).rarity(Rarity.EPIC)));
 
     public static final Item MONULITE_AXE = registerItem("monulite_axe",
-            setting -> new Item(setting.axe(ModToolMaterials.MONULITE_AXE,3, -3.0f).rarity(Rarity.EPIC)));
+            setting -> new Item(setting.axe(ModToolMaterials.MONULITE_AXE,6, -3.0f).rarity(Rarity.EPIC)));
 
     public static final Item MONULITE_HOE = registerItem("monulite_hoe",
             setting -> new Item(setting.sword(ModToolMaterials.MONULITE_HOE,1, 0.0f).rarity(Rarity.EPIC)));

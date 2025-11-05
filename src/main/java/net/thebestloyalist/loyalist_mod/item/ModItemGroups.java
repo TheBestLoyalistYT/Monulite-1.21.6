@@ -24,6 +24,11 @@ public class ModItemGroups {
                         entries.add(ModItems.MONULITE_OOZ);
                         entries.add(ModItems.MONULITE_COIN);
                         entries.add(ModItems.COIN_MOLD);
+                        entries.add(ModItems.MONULITE_SWORD);
+                        entries.add(ModItems.MONULITE_PICKAXE);
+                        entries.add(ModItems.MONULITE_SHOVEL);
+                        entries.add(ModItems.MONULITE_AXE);
+                        entries.add(ModItems.MONULITE_HOE);
 
                     }).build());
 
